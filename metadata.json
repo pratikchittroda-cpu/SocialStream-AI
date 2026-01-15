@@ -1,0 +1,5 @@
+{
+  "name": "SocialStream AI",
+  "description": "A cross-platform social media content generator powered by Gemini 3 Pro. Generate tailored posts and high-quality images for LinkedIn, Twitter, and Instagram instantly.",
+  "requestFramePermissions": []
+}
